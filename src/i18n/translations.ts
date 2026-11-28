@@ -34,7 +34,7 @@ export const translations: Record<Language, TranslationContent> = {
       portraitCaption: 'La persona detrás del código.',
       current: 'Actualmente en Llamas',
       currentRole: 'IoT y automatización',
-      location: 'Disponible en Barcelona desde diciembre',
+      location: 'Barcelona, España',
     },
     projects: {
       label: '01 / Proyecto destacado',
@@ -43,6 +43,7 @@ export const translations: Record<Language, TranslationContent> = {
       period: 'Enero 2024 — presente',
       description: 'Una aplicación para seguir los esports de League of Legends. Un proyecto propio que conecta mi interés por la competición con lo que más me gusta construir: experiencias móviles.',
       logoCaption: 'Identidad del proyecto · No es una captura de la app',
+      playCta: 'Ver en Google Play',
       downloads: 'descargas orgánicas',
       installs: 'instalaciones activas',
       snapshot: 'Cifras históricas recogidas en el CV; fecha de medición desconocida. No son analíticas en tiempo real.',
@@ -220,7 +221,7 @@ export const translations: Record<Language, TranslationContent> = {
       portraitCaption: 'The person behind the code.',
       current: 'Currently at Llamas',
       currentRole: 'IoT & automation',
-      location: 'Available in Barcelona from December',
+      location: 'Barcelona, Spain',
     },
     projects: {
       label: '01 / Selected project',
@@ -229,6 +230,7 @@ export const translations: Record<Language, TranslationContent> = {
       period: 'January 2024 — present',
       description: 'An app for following League of Legends esports. A personal product that brings my interest in competition together with what I most enjoy building: mobile experiences.',
       logoCaption: 'Project identity · Not an app screenshot',
+      playCta: 'View on Google Play',
       downloads: 'organic downloads',
       installs: 'active installs',
       snapshot: 'Historical figures from the supplied CV; measurement date unknown. Not live analytics.',

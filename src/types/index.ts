@@ -84,6 +84,7 @@ export interface TranslationContent {
     period: string;
     description: string;
     logoCaption: string;
+    playCta: string;
     downloads: string;
     installs: string;
     snapshot: string;

@@ -18,24 +18,25 @@ const Projects = () => {
       </div>
 
       <article className="flagship">
-        <div className="project-identity">
-          <p className="technical-label">{t.projects.category}</p>
-          <figure className="project-mark">
-            <img
-              src={portfolioAssets.tracker}
-              alt="LoL Esports Tracker"
-              width={320}
-              height={320}
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption>{t.projects.logoCaption}</figcaption>
-          </figure>
-          <p className="project-period">{t.projects.period}</p>
-        </div>
-
         <div className="project-story">
-          <h3>{flagshipProject.title}</h3>
+          <div className="project-identity">
+            <p className="technical-label">{t.projects.category}</p>
+            <figure className="project-mark">
+              <img
+                src={portfolioAssets.tracker}
+                alt="LoL Esports Tracker"
+                width={320}
+                height={320}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>{t.projects.logoCaption}</figcaption>
+            </figure>
+            <div>
+              <h3>{flagshipProject.title}</h3>
+              <p className="project-period">{t.projects.period}</p>
+            </div>
+          </div>
           <p className="project-description">{t.projects.description}</p>
           <ul className="tool-list" aria-label={t.nav.technologies}>
             {flagshipProject.technologies.map(technology => (
@@ -43,7 +44,9 @@ const Projects = () => {
             ))}
           </ul>
 
-          <AppShowcase />
+          <a href="https://play.google.com/store/apps/details?id=com.alvarominarro.lolesportstracker" className="project-play-cta">
+            {t.projects.playCta}<ArrowUpRight aria-hidden="true" size={18} />
+          </a>
           <dl className="project-metrics">
             <div>
               <dt>{t.projects[metrics.primaryLabel]}</dt>
@@ -81,6 +84,7 @@ const Projects = () => {
             <ArrowUpRight aria-hidden="true" size={18} />
           </a>
         </div>
+        <AppShowcase />
       </article>
     </Section>
   );

@@ -41,6 +41,11 @@ const AppShowcase = () => {
       onTouchCancel={() => { touchStart.current = null; }}
     >
       <p className="technical-label showcase-label">{t.projects.showcase.label}</p>
+      <div className="showcase-controls">
+        <button type="button" onClick={() => move(-1)} aria-label={t.projects.showcase.previous}>←</button>
+        <span className="technical-label" aria-live="polite" aria-atomic="true">{active + 1} / {screens.length} · {t.projects.showcase[screens[active].id].label}</span>
+        <button type="button" onClick={() => move(1)} aria-label={t.projects.showcase.next}>→</button>
+      </div>
       <div className="showcase-grid">
         {screens.map((screen, index) => (
           <figure className={`showcase-item${index === active ? ' is-active' : ''}`} key={screen.id} aria-hidden={index !== active}>
@@ -59,11 +64,6 @@ const AppShowcase = () => {
             </figcaption>
           </figure>
         ))}
-      </div>
-      <div className="showcase-controls">
-        <button type="button" onClick={() => move(-1)} aria-label={t.projects.showcase.previous}>←</button>
-        <span className="technical-label" aria-live="polite" aria-atomic="true">{active + 1} / {screens.length} · {t.projects.showcase[screens[active].id].label}</span>
-        <button type="button" onClick={() => move(1)} aria-label={t.projects.showcase.next}>→</button>
       </div>
     </div>
   );
