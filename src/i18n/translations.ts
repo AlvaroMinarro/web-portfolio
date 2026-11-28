@@ -49,6 +49,8 @@ export const translations: Record<Language, TranslationContent> = {
       snapshotDated: '* Cifras recogidas en el CV; datos de {date}. No son analíticas en tiempo real.',
       showcase: {
         label: 'La app, en vivo',
+        previous: 'Captura anterior',
+        next: 'Captura siguiente',
         mosaic: {
           label: '01 · Mosaico',
           text: 'La pantalla de inicio reúne próximos encuentros y partidos del día por competición.',
@@ -233,6 +235,8 @@ export const translations: Record<Language, TranslationContent> = {
       snapshotDated: '* Figures from the CV; data as of {date}. Not live analytics.',
       showcase: {
         label: 'The app, live',
+        previous: 'Previous screenshot',
+        next: 'Next screenshot',
         mosaic: {
           label: '01 · Mosaic',
           text: 'The home screen brings together upcoming fixtures and matches for the day by competition.',

@@ -90,6 +90,8 @@ export interface TranslationContent {
     snapshotDated: string;
     showcase: {
       label: string;
+      previous: string;
+      next: string;
       mosaic: { label: string; text: string };
       details: { label: string; text: string };
       stats: { label: string; text: string };

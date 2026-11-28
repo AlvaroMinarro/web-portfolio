@@ -430,10 +430,17 @@
   @media (max-width: 767px) {
     .section-rail { display: none; }
   }
-  /* Keep each complete phone capture with its caption at every viewport size. */
-  .app-showcase { margin-block: 3rem; }
+  /* Stack complete captures and captions so they fade together. */
+  .app-showcase { margin-block: 3rem; touch-action: pan-y pinch-zoom; }
   .showcase-label { margin-bottom: 1.5rem; }
-  .showcase-grid { display: grid; gap: 2.5rem; }
+  .showcase-grid { display: grid; }
+  .showcase-item { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 350ms ease, visibility 0s linear 350ms; }
+  .showcase-item.is-active { opacity: 1; visibility: visible; transition: opacity 350ms ease; }
+  .showcase-controls { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
+  .showcase-controls .technical-label { margin: 0; text-align: center; }
+  .showcase-controls button { flex: none; min-width: 2.75rem; min-height: 2.75rem; border: 1px solid var(--color-rule); color: var(--color-text); background: transparent; font-size: 1.25rem; cursor: pointer; }
+  .showcase-controls button:focus-visible { outline: 2px solid var(--color-accent-bright); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { .showcase-item, .showcase-item.is-active { transition: none; } }
   .showcase-item {
     display: grid;
     grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);
