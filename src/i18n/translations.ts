@@ -51,15 +51,15 @@ export const translations: Record<Language, TranslationContent> = {
         label: 'La app, en vivo',
         mosaic: {
           label: '01 · Mosaico',
-          text: 'La jornada completa de un vistazo: todos los partidos del día, organizados por liga y estado.',
+          text: 'La pantalla de inicio reúne próximos encuentros y partidos del día por competición.',
         },
         details: {
           label: '02 · Partidos',
-          text: 'Cada partida bajo el microscopio, con el mismo código Compose Multiplatform corriendo en Android e iOS.',
+          text: 'Los detalles de un encuentro muestran los equipos y sus alineaciones.',
         },
         stats: {
           label: '03 · Estadísticas',
-          text: 'Con más pantalla, más juego: el layout adaptativo despliega las estadísticas del torneo en tablet.',
+          text: 'Las estadísticas de liga permiten consultar clasificaciones de jugadores, equipos y selecciones.',
         },
         widget: {
           label: '04 · Inicio',
@@ -235,15 +235,15 @@ export const translations: Record<Language, TranslationContent> = {
         label: 'The app, live',
         mosaic: {
           label: '01 · Mosaic',
-          text: 'The full matchday at a glance: every game of the day, organized by league and status.',
+          text: 'The home screen brings together upcoming fixtures and matches for the day by competition.',
         },
         details: {
           label: '02 · Matches',
-          text: 'Every match under the microscope, the same Compose Multiplatform code running on Android and iOS.',
+          text: 'Match details bring the teams and their lineups together.',
         },
         stats: {
           label: '03 · Statistics',
-          text: 'More screen, more game: the adaptive layout unfolds the tournament statistics on tablet.',
+          text: 'League statistics show rankings for players, teams, and picks.',
         },
         widget: {
           label: '04 · Home',
