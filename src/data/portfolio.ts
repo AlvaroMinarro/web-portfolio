@@ -1,4 +1,4 @@
-import { Archive, House, Layers, LayoutPanelTop, Network, ToggleRight, type LucideIcon } from 'lucide-react';
+import { Archive, Code2, House, Layers, LayoutPanelTop, Network, Radio, ToggleRight, Workflow, type LucideIcon } from 'lucide-react';
 import type { Technology, Experience, ContactLink } from '@/types';
 import type { CvProjectMetrics } from './projectMetrics';
 
@@ -9,7 +9,11 @@ export const portfolioAssets = {
   llamas: `${BASE_URL}llamas-logo.webp`,
   navilens: `${BASE_URL}navilens.svg`,
   tracker: `${BASE_URL}lolesportstracker.png`,
-  cv: `${BASE_URL}AlvaroMinarro-CV.pdf`,
+  cv: {
+    es: 'AlvaroMinarro-CV.pdf',
+    en: 'AlvaroMinarro-CV-EN.pdf',
+  },
+  baseUrl: BASE_URL,
   androidPeek: `${BASE_URL}android-peek.svg`,
 };
 
@@ -42,13 +46,18 @@ export const technologyLogos: Partial<Record<string, string>> = {
 
 // Neutral concept illustrations, not product logos (see asset provenance).
 // Exact tool names keep related brands and shared substrings from claiming an identity.
+const automationTools = ['Lua', 'LogicMachine', 'KNX', 'Zigbee', 'Home Assistant', 'Shelly'];
+
 export const technologySymbols: Partial<Record<string, LucideIcon>> = {
   'Kotlin Multiplatform': Layers,
   'Compose Multiplatform': LayoutPanelTop,
   'AWS S3': Archive,
   'Home Assistant': House,
   Shelly: ToggleRight,
-  IoT: Network,
+  Lua: Code2,
+  LogicMachine: Workflow,
+  KNX: Network,
+  Zigbee: Radio,
 };
 
 export const technologies: Technology[] = [
@@ -64,7 +73,7 @@ export const technologies: Technology[] = [
   },
   {
     id: 'systems',
-    tools: ['Home Assistant', 'Shelly', 'IoT'],
+    tools: automationTools,
     evidenceSection: 'about',
   },
 ];
@@ -74,7 +83,7 @@ export const experiences: Experience[] = [
     id: 'llamas',
     company: 'Llamas',
     category: 'employment',
-    technologies: ['Home Assistant', 'Shelly', 'IoT'],
+    technologies: automationTools,
     logo: portfolioAssets.llamas,
   },
   {
