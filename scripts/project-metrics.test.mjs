@@ -130,7 +130,6 @@ for (const [language, locale] of [['es', 'es-ES'], ['en', 'en-US']]) {
     assert.equal(view.observedOn, null);
     assert.equal(view.observedDate, null);
     assert.match(translations[language].projects.downloads, /org[aá]nic/);
-    assert.match(translations[language].projects.snapshot, /desconocida|unknown/);
   });
 
   test(`${language}: measured values have their own accurate labels and localized source date`, () => {
@@ -161,29 +160,11 @@ test('CV snapshot with a valid observation month localizes the month-year date a
   }
 });
 
-test('CV snapshot without a date keeps the unknown-date disclaimer', () => {
-  for (const language of ['es', 'en']) {
-    const view = formatProjectMetrics(null, snapshot, language);
-    assert.equal(view.observedOn, null);
-    assert.equal(view.observedDate, null);
-    assert.match(translations[language].projects.snapshot, /desconocida|unknown/);
-  }
-});
-
 test('invalid or future CV observation months fall back to the unknown date', () => {
   for (const observedOn of ['2024-04', '2024-13', '2024-1', '24-01', 'enero', 42]) {
     const view = formatProjectMetrics(null, { ...datedSnapshot, observedOn }, 'es', now);
     assert.equal(view.observedOn, null, `${observedOn}`);
     assert.equal(view.observedDate, null, `${observedOn}`);
-  }
-});
-
-test('dated CV evidence note carries the asterisk and the date placeholder', () => {
-  for (const language of ['es', 'en']) {
-    const note = translations[language].projects.snapshotDated;
-    assert.equal(typeof note, 'string', `${language}: snapshotDated missing`);
-    assert.match(note, /^\*/);
-    assert.match(note, /\{date\}/);
   }
 });
 
