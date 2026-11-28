@@ -34,7 +34,7 @@ export const translations: Record<Language, TranslationContent> = {
       portraitCaption: 'La persona detrás del código.',
       current: 'Actualmente en Llamas',
       currentRole: 'IoT y automatización',
-      location: 'Disponible en Barcelona desde diciembre',
+      location: 'Barcelona, España',
     },
     projects: {
       label: '01 / Proyecto destacado',
@@ -43,10 +43,9 @@ export const translations: Record<Language, TranslationContent> = {
       period: 'Enero 2024 — presente',
       description: 'Una aplicación para seguir los esports de League of Legends. Un proyecto propio que conecta mi interés por la competición con lo que más me gusta construir: experiencias móviles.',
       logoCaption: 'Identidad del proyecto · No es una captura de la app',
+      playCta: 'Ver en Google Play',
       downloads: 'descargas orgánicas',
       installs: 'instalaciones activas',
-      snapshot: 'Cifras históricas recogidas en el CV; fecha de medición desconocida. No son analíticas en tiempo real.',
-      snapshotDated: '* Cifras recogidas en el CV; datos de {date}. No son analíticas en tiempo real.',
       showcase: {
         label: 'La app, en vivo',
         previous: 'Captura anterior',
@@ -167,11 +166,11 @@ export const translations: Record<Language, TranslationContent> = {
         },
         systems: {
           title: 'Sistemas conectados',
-          description: 'Dispositivos, comunicaciones y automatización que conectan el software con espacios físicos.',
+          description: 'Programación en Lua sobre LogicMachine para automatización industrial e integración de KNX, Zigbee y Home Assistant en viviendas.',
           evidence: 'En mi trabajo en Llamas',
         },
       },
-      visualNote: 'Kotlin Multiplatform, Compose Multiplatform, AWS S3, Home Assistant, Shelly e IoT usan ilustraciones conceptuales, no logotipos oficiales. Las demás herramientas muestran logotipos de marca.',
+      visualNote: 'Los iconos de sistemas conectados, Kotlin Multiplatform, Compose Multiplatform y AWS S3 son ilustraciones conceptuales, no logotipos oficiales.',
       workflow: 'En el día a día / Git · GitHub · GitLab · Asana',
     },
     contact: {
@@ -220,7 +219,7 @@ export const translations: Record<Language, TranslationContent> = {
       portraitCaption: 'The person behind the code.',
       current: 'Currently at Llamas',
       currentRole: 'IoT & automation',
-      location: 'Available in Barcelona from December',
+      location: 'Barcelona, Spain',
     },
     projects: {
       label: '01 / Selected project',
@@ -229,10 +228,9 @@ export const translations: Record<Language, TranslationContent> = {
       period: 'January 2024 — present',
       description: 'An app for following League of Legends esports. A personal product that brings my interest in competition together with what I most enjoy building: mobile experiences.',
       logoCaption: 'Project identity · Not an app screenshot',
+      playCta: 'View on Google Play',
       downloads: 'organic downloads',
       installs: 'active installs',
-      snapshot: 'Historical figures from the supplied CV; measurement date unknown. Not live analytics.',
-      snapshotDated: '* Figures from the CV; data as of {date}. Not live analytics.',
       showcase: {
         label: 'The app, live',
         previous: 'Previous screenshot',
@@ -353,11 +351,11 @@ export const translations: Record<Language, TranslationContent> = {
         },
         systems: {
           title: 'Connected systems',
-          description: 'Devices, communications, and automation that connect software to physical spaces.',
+          description: 'Lua programming on LogicMachine for industrial automation, plus integration of KNX, Zigbee, and Home Assistant in residential buildings.',
           evidence: 'In my work at Llamas',
         },
       },
-      visualNote: 'Kotlin Multiplatform, Compose Multiplatform, AWS S3, Home Assistant, Shelly and IoT use conceptual illustrations, not official logos. The other tools display brand logos.',
+      visualNote: 'Icons for connected systems, Kotlin Multiplatform, Compose Multiplatform, and AWS S3 are conceptual illustrations, not official logos.',
       workflow: 'Day to day / Git · GitHub · GitLab · Asana',
     },
     contact: {
