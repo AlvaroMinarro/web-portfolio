@@ -4,7 +4,8 @@ import { Button, Section, StreamText } from '@components/ui';
 import { portfolioAssets } from '@/data/portfolio';
 
 const Hero = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const cv = portfolioAssets.cv[language];
 
   return (
     <Section id="home" className="hero-section">
@@ -38,8 +39,8 @@ const Hero = () => {
               />
               <Button
                 variant="secondary"
-                href={portfolioAssets.cv}
-                download="AlvaroMinarro-CV.pdf"
+                href={`${portfolioAssets.baseUrl}${cv}`}
+                download={cv}
               >
                 {t.hero.downloadCV}
                 <Download aria-hidden="true" size={18} />
