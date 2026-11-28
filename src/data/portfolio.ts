@@ -9,7 +9,11 @@ export const portfolioAssets = {
   llamas: `${BASE_URL}llamas-logo.webp`,
   navilens: `${BASE_URL}navilens.svg`,
   tracker: `${BASE_URL}lolesportstracker.png`,
-  cv: `${BASE_URL}AlvaroMinarro-CV.pdf`,
+  cv: {
+    es: 'AlvaroMinarro-CV.pdf',
+    en: 'AlvaroMinarro-CV-EN.pdf',
+  },
+  baseUrl: BASE_URL,
   androidPeek: `${BASE_URL}android-peek.svg`,
 };
 

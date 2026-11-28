@@ -34,7 +34,7 @@ export const translations: Record<Language, TranslationContent> = {
       portraitCaption: 'La persona detrás del código.',
       current: 'Actualmente en Llamas',
       currentRole: 'IoT y automatización',
-      location: 'Murcia, España',
+      location: 'Disponible en Barcelona desde diciembre',
     },
     projects: {
       label: '01 / Proyecto destacado',
@@ -87,8 +87,8 @@ export const translations: Record<Language, TranslationContent> = {
       currentLabel: 'Trabajo actual / Presencial · Murcia',
       currentRole: 'Ingeniero de IoT y automatización',
       currentPeriod: 'Septiembre 2026 — presente · Tiempo completo',
-      currentDescription: 'Diseño, configuración e integración de sistemas conectados. Desde automatizar iluminación y cargas hasta conectar dispositivos con la lógica que los hace funcionar.',
-      currentTools: 'Home Assistant / Shelly / Hardware local',
+      currentDescription: 'Programo lógica de control para ventilación y maquinaria industrial e integro sistemas de iluminación y climatización en viviendas.',
+      currentTools: 'Lua / LogicMachine / KNX / Zigbee / Home Assistant',
       experienceCta: 'Ver mi trayectoria',
     },
     experience: {
@@ -106,9 +106,8 @@ export const translations: Record<Language, TranslationContent> = {
           metadata: 'Tiempo completo · Murcia · Presencial',
           description: 'Diseño, configuración e integración para hogares y sistemas industriales, combinando dispositivos conectados con lógica de automatización.',
           details: [
-            'Integración de Home Assistant, Shelly y dispositivos inteligentes.',
-            'Automatización de iluminación y cargas; ejecución en mini-PCs locales o hardware dedicado.',
-            'Configuración de comunicaciones, lógica de automatización y resolución de problemas.',
+            'Programación en Lua sobre LogicMachine para ajustar automáticamente la ventilación y la maquinaria industrial según lecturas de sensores y variables KNX.',
+            'Integración de KNX, Zigbee y Home Assistant para automatizar iluminación y climatización en varias viviendas, desde la pasarela hasta las entidades de control.',
           ],
         },
         navilens: {
@@ -179,10 +178,10 @@ export const translations: Record<Language, TranslationContent> = {
       description: '¿Hablamos de software, de un producto o de una idea? Puedes escribirme directamente o conocer más de mi trabajo aquí.',
       email: 'Escríbeme',
       cvLabel: 'Mi trayectoria, en PDF',
-      cvNote: 'CV suministrado de julio/agosto de 2026. Anterior a mi incorporación a Llamas; la trayectoria de esta web incluye ese puesto.',
+      cvNote: 'Versión en español · PDF.',
     },
     footer: {
-      identity: 'Ingeniería de software / Murcia, España',
+      identity: 'Ingeniería de software / España',
       theme: 'Identidad visual / Solitude Pine',
     },
   },
@@ -219,7 +218,7 @@ export const translations: Record<Language, TranslationContent> = {
       portraitCaption: 'The person behind the code.',
       current: 'Currently at Llamas',
       currentRole: 'IoT & automation',
-      location: 'Murcia, Spain',
+      location: 'Available in Barcelona from December',
     },
     projects: {
       label: '01 / Selected project',
@@ -272,8 +271,8 @@ export const translations: Record<Language, TranslationContent> = {
       currentLabel: 'Current work / On-site · Murcia',
       currentRole: 'IoT & Automation Engineer',
       currentPeriod: 'September 2026 — present · Full-time',
-      currentDescription: 'Designing, configuring, and integrating connected systems. From lighting and load automation to connecting devices with the logic that makes them work.',
-      currentTools: 'Home Assistant / Shelly / Local hardware',
+      currentDescription: 'I write control logic for industrial ventilation and machinery and integrate lighting and climate control in residential buildings.',
+      currentTools: 'Lua / LogicMachine / KNX / Zigbee / Home Assistant',
       experienceCta: 'Explore my experience',
     },
     experience: {
@@ -291,9 +290,8 @@ export const translations: Record<Language, TranslationContent> = {
           metadata: 'Full-time · Murcia · On-site',
           description: 'Designing, configuring, and integrating systems for homes and industrial environments, bringing connected devices together with automation logic.',
           details: [
-            'Integration of Home Assistant, Shelly, and smart devices.',
-            'Lighting and load automation, running on local mini-PCs or dedicated hardware.',
-            'Communications configuration, automation logic, and troubleshooting.',
+            'Wrote Lua control logic on LogicMachine to automatically adjust industrial ventilation and machinery based on sensor readings and KNX variables.',
+            'Integrated KNX, Zigbee, and Home Assistant to automate lighting and climate control across multiple homes, from the gateway to the control entities.',
           ],
         },
         navilens: {
@@ -364,10 +362,10 @@ export const translations: Record<Language, TranslationContent> = {
       description: 'Want to talk about software, a product, or an idea? Get in touch directly, or explore more of my work here.',
       email: 'Email me',
       cvLabel: 'My experience, in a PDF',
-      cvNote: 'Supplied July/August 2026 CV. It predates my role at Llamas; the experience on this website includes that role.',
+      cvNote: 'English version · PDF.',
     },
     footer: {
-      identity: 'Software engineering / Murcia, Spain',
+      identity: 'Software engineering / Spain',
       theme: 'Visual identity / Solitude Pine',
     },
   },
