@@ -6,7 +6,8 @@ import { contactLinks, portfolioAssets } from '@/data/portfolio';
 const contactIcons = { email: Mail, github: Github, linkedin: Linkedin };
 
 const Contact = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const cv = portfolioAssets.cv[language];
 
   return (
     <Section id="contact" className="contact-section">
@@ -43,8 +44,8 @@ const Contact = () => {
             <p id="cv-note">{t.contact.cvNote}</p>
             <Button
               variant="secondary"
-              href={portfolioAssets.cv}
-              download="AlvaroMinarro-CV.pdf"
+              href={`${portfolioAssets.baseUrl}${cv}`}
+              download={cv}
               aria-describedby="cv-note"
             >
               {t.hero.downloadCV}
