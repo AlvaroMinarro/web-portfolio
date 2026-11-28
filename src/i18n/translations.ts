@@ -46,8 +46,6 @@ export const translations: Record<Language, TranslationContent> = {
       playCta: 'Ver en Google Play',
       downloads: 'descargas orgánicas',
       installs: 'instalaciones activas',
-      snapshot: 'Cifras históricas recogidas en el CV; fecha de medición desconocida. No son analíticas en tiempo real.',
-      snapshotDated: '* Cifras recogidas en el CV; datos de {date}. No son analíticas en tiempo real.',
       showcase: {
         label: 'La app, en vivo',
         previous: 'Captura anterior',
@@ -233,8 +231,6 @@ export const translations: Record<Language, TranslationContent> = {
       playCta: 'View on Google Play',
       downloads: 'organic downloads',
       installs: 'active installs',
-      snapshot: 'Historical figures from the supplied CV; measurement date unknown. Not live analytics.',
-      snapshotDated: '* Figures from the CV; data as of {date}. Not live analytics.',
       showcase: {
         label: 'The app, live',
         previous: 'Previous screenshot',
