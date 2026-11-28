@@ -25,6 +25,13 @@ test('featured project stacks on narrow screens and places the gallery in a dedi
   assert.match(css, /\.flagship\s*>\s*\.app-showcase\s*\{[^}]*grid-column:\s*2\s*;/);
 });
 
+test('CV fallback figures show no provenance note while Google Play figures retain their dated disclosure', () => {
+  assert.match(project, /metrics\.source === 'google-play'\s*&&\s*\(\s*<p className="evidence-note">/);
+  assert.match(project, /<time dateTime=\{metrics\.observedOn\}>\{metrics\.observedDate\}<\/time>/);
+  assert.match(project, /t\.projects\.reportingDelay/);
+  assert.doesNotMatch(project, /t\.projects\.snapshot/);
+});
+
 test('carousel controls precede the complete capture stage', () => {
   assert.ok(showcase.indexOf('className="showcase-controls"') < showcase.indexOf('className="showcase-grid"'));
   assert.match(css, /\.showcase-screen\s*\{[^}]*height:\s*auto/s);

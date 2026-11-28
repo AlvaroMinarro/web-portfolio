@@ -87,8 +87,6 @@ export interface TranslationContent {
     playCta: string;
     downloads: string;
     installs: string;
-    snapshot: string;
-    snapshotDated: string;
     showcase: {
       label: string;
       previous: string;
