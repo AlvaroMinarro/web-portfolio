@@ -1,78 +1,69 @@
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { useLanguage } from '@hooks/index';
+import { nextIndex, swipeDirection } from '../../utils/appShowcase';
 
 const BASE_URL = import.meta.env.BASE_URL;
 
-type ShowcaseScreen = {
-  id: 'mosaic' | 'details' | 'stats' | 'widget';
-  src: string;
-  frame: 'phone' | 'wide' | 'widget';
-};
+const screens = [
+  { id: 'mosaic', src: `${BASE_URL}app-screens/mosaic.webp` },
+  { id: 'details', src: `${BASE_URL}app-screens/match-details.webp` },
+  { id: 'stats', src: `${BASE_URL}app-screens/stats.webp` },
+  { id: 'widget', src: `${BASE_URL}app-screens/widget.webp` },
+] as const;
 
-const screens: ShowcaseScreen[] = [
-  { id: 'mosaic', src: `${BASE_URL}app-screens/mosaic.webp`, frame: 'wide' },
-  { id: 'details', src: `${BASE_URL}app-screens/match-details.webp`, frame: 'phone' },
-  { id: 'stats', src: `${BASE_URL}app-screens/stats.webp`, frame: 'wide' },
-  { id: 'widget', src: `${BASE_URL}app-screens/widget.webp`, frame: 'widget' },
-];
-
-/**
- * Apple-style scroll theater for the flagship app: the screens stay pinned in a
- * sticky stage while the caption column scrolls through numbered acts, each
- * zone flipping the live screen with the site's reveal easing. The screens are
- * decorative (the captions carry the meaning), lazy-loaded, and reduced motion
- * flattens the crossfade into an instant swap.
- */
 const AppShowcase = () => {
   const { t } = useLanguage();
-  const zoneRefs = useRef<(HTMLParagraphElement | null)[]>([]);
-  const [stage, setStage] = useState(0);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        const index = Number((entry.target as HTMLElement).dataset.stage);
-        if (Number.isInteger(index) && index >= 0 && index < screens.length) {
-          setStage(index);
-        }
-      }
-    }, { rootMargin: '-40% 0px -40% 0px', threshold: 0 });
-    for (const zone of zoneRefs.current) {
-      if (zone) observer.observe(zone);
-    }
-    return () => observer.disconnect();
-  }, []);
+  const [active, setActive] = useState(0);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
+  const move = (direction: number) => setActive(index => nextIndex(index, direction, screens.length));
 
   return (
-    <div className="app-showcase">
+    <div
+      className="app-showcase"
+      role="region"
+      aria-label={t.projects.showcase.label}
+      onKeyDown={event => {
+        if (event.key === 'ArrowLeft') move(-1);
+        if (event.key === 'ArrowRight') move(1);
+      }}
+      onTouchStart={event => {
+        const touch = event.touches[0];
+        touchStart.current = event.touches.length === 1 && touch ? { x: touch.clientX, y: touch.clientY } : null;
+      }}
+      onTouchEnd={event => {
+        const touch = event.changedTouches[0];
+        if (touchStart.current && touch && event.touches.length === 0) {
+          const direction = swipeDirection(touchStart.current.x, touchStart.current.y, touch.clientX, touch.clientY);
+          if (direction) move(direction);
+        }
+        touchStart.current = null;
+      }}
+      onTouchCancel={() => { touchStart.current = null; }}
+    >
       <p className="technical-label showcase-label">{t.projects.showcase.label}</p>
+      <div className="showcase-controls">
+        <button type="button" onClick={() => move(-1)} aria-label={t.projects.showcase.previous}>←</button>
+        <span className="technical-label" aria-live="polite" aria-atomic="true">{active + 1} / {screens.length} · {t.projects.showcase[screens[active].id].label}</span>
+        <button type="button" onClick={() => move(1)} aria-label={t.projects.showcase.next}>→</button>
+      </div>
       <div className="showcase-grid">
-        <div className="showcase-stage" aria-hidden="true">
-          {screens.map((screen, index) => (
+        {screens.map((screen, index) => (
+          <figure className={`showcase-item${index === active ? ' is-active' : ''}`} key={screen.id} aria-hidden={index !== active}>
             <img
-              key={screen.id}
               src={screen.src}
               alt=""
+              width="720"
+              height="1607"
               loading="lazy"
               decoding="async"
-              className={`showcase-screen showcase-screen--${screen.frame}${index === stage ? ' is-live' : ''}`}
+              className="showcase-screen"
             />
-          ))}
-        </div>
-        <div className="showcase-captions">
-          {screens.map((screen, index) => (
-            <p
-              key={screen.id}
-              className={`showcase-caption${index === stage ? ' is-live' : ''}`}
-              data-stage={index}
-              ref={node => { zoneRefs.current[index] = node; }}
-            >
+            <figcaption className="showcase-caption">
               <span className="technical-label">{t.projects.showcase[screen.id].label}</span>
               <span>{t.projects.showcase[screen.id].text}</span>
-            </p>
-          ))}
-        </div>
+            </figcaption>
+          </figure>
+        ))}
       </div>
     </div>
   );

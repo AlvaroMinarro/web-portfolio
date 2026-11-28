@@ -34,7 +34,7 @@ export const translations: Record<Language, TranslationContent> = {
       portraitCaption: 'La persona detrás del código.',
       current: 'Actualmente en Llamas',
       currentRole: 'IoT y automatización',
-      location: 'Murcia, España',
+      location: 'Barcelona, España',
     },
     projects: {
       label: '01 / Proyecto destacado',
@@ -43,23 +43,24 @@ export const translations: Record<Language, TranslationContent> = {
       period: 'Enero 2024 — presente',
       description: 'Una aplicación para seguir los esports de League of Legends. Un proyecto propio que conecta mi interés por la competición con lo que más me gusta construir: experiencias móviles.',
       logoCaption: 'Identidad del proyecto · No es una captura de la app',
+      playCta: 'Ver en Google Play',
       downloads: 'descargas orgánicas',
       installs: 'instalaciones activas',
-      snapshot: 'Cifras históricas recogidas en el CV; fecha de medición desconocida. No son analíticas en tiempo real.',
-      snapshotDated: '* Cifras recogidas en el CV; datos de {date}. No son analíticas en tiempo real.',
       showcase: {
         label: 'La app, en vivo',
+        previous: 'Captura anterior',
+        next: 'Captura siguiente',
         mosaic: {
           label: '01 · Mosaico',
-          text: 'La jornada completa de un vistazo: todos los partidos del día, organizados por liga y estado.',
+          text: 'La pantalla de inicio reúne próximos encuentros y partidos del día por competición.',
         },
         details: {
           label: '02 · Partidos',
-          text: 'Cada partida bajo el microscopio, con el mismo código Compose Multiplatform corriendo en Android e iOS.',
+          text: 'Los detalles de un encuentro muestran los equipos y sus alineaciones.',
         },
         stats: {
           label: '03 · Estadísticas',
-          text: 'Con más pantalla, más juego: el layout adaptativo despliega las estadísticas del torneo en tablet.',
+          text: 'Las estadísticas de liga permiten consultar clasificaciones de jugadores, equipos y selecciones.',
         },
         widget: {
           label: '04 · Inicio',
@@ -87,8 +88,8 @@ export const translations: Record<Language, TranslationContent> = {
       currentLabel: 'Trabajo actual / Presencial · Murcia',
       currentRole: 'Ingeniero de IoT y automatización',
       currentPeriod: 'Septiembre 2026 — presente · Tiempo completo',
-      currentDescription: 'Diseño, configuración e integración de sistemas conectados. Desde automatizar iluminación y cargas hasta conectar dispositivos con la lógica que los hace funcionar.',
-      currentTools: 'Home Assistant / Shelly / Hardware local',
+      currentDescription: 'Programo lógica de control para ventilación y maquinaria industrial e integro sistemas de iluminación y climatización en viviendas.',
+      currentTools: 'Lua / LogicMachine / KNX / Zigbee / Home Assistant',
       experienceCta: 'Ver mi trayectoria',
     },
     experience: {
@@ -106,9 +107,8 @@ export const translations: Record<Language, TranslationContent> = {
           metadata: 'Tiempo completo · Murcia · Presencial',
           description: 'Diseño, configuración e integración para hogares y sistemas industriales, combinando dispositivos conectados con lógica de automatización.',
           details: [
-            'Integración de Home Assistant, Shelly y dispositivos inteligentes.',
-            'Automatización de iluminación y cargas; ejecución en mini-PCs locales o hardware dedicado.',
-            'Configuración de comunicaciones, lógica de automatización y resolución de problemas.',
+            'Programación en Lua sobre LogicMachine para ajustar automáticamente la ventilación y la maquinaria industrial según lecturas de sensores y variables KNX.',
+            'Integración de KNX, Zigbee y Home Assistant para automatizar iluminación y climatización en varias viviendas, desde la pasarela hasta las entidades de control.',
           ],
         },
         navilens: {
@@ -166,11 +166,11 @@ export const translations: Record<Language, TranslationContent> = {
         },
         systems: {
           title: 'Sistemas conectados',
-          description: 'Dispositivos, comunicaciones y automatización que conectan el software con espacios físicos.',
+          description: 'Programación en Lua sobre LogicMachine para automatización industrial e integración de KNX, Zigbee y Home Assistant en viviendas.',
           evidence: 'En mi trabajo en Llamas',
         },
       },
-      visualNote: 'Kotlin Multiplatform, Compose Multiplatform, AWS S3, Home Assistant, Shelly e IoT usan ilustraciones conceptuales, no logotipos oficiales. Las demás herramientas muestran logotipos de marca.',
+      visualNote: 'Los iconos de sistemas conectados, Kotlin Multiplatform, Compose Multiplatform y AWS S3 son ilustraciones conceptuales, no logotipos oficiales.',
       workflow: 'En el día a día / Git · GitHub · GitLab · Asana',
     },
     contact: {
@@ -179,10 +179,10 @@ export const translations: Record<Language, TranslationContent> = {
       description: '¿Hablamos de software, de un producto o de una idea? Puedes escribirme directamente o conocer más de mi trabajo aquí.',
       email: 'Escríbeme',
       cvLabel: 'Mi trayectoria, en PDF',
-      cvNote: 'CV suministrado de julio/agosto de 2026. Anterior a mi incorporación a Llamas; la trayectoria de esta web incluye ese puesto.',
+      cvNote: 'Versión en español · PDF.',
     },
     footer: {
-      identity: 'Ingeniería de software / Murcia, España',
+      identity: 'Ingeniería de software / España',
       theme: 'Identidad visual / Solitude Pine',
     },
   },
@@ -219,7 +219,7 @@ export const translations: Record<Language, TranslationContent> = {
       portraitCaption: 'The person behind the code.',
       current: 'Currently at Llamas',
       currentRole: 'IoT & automation',
-      location: 'Murcia, Spain',
+      location: 'Barcelona, Spain',
     },
     projects: {
       label: '01 / Selected project',
@@ -228,23 +228,24 @@ export const translations: Record<Language, TranslationContent> = {
       period: 'January 2024 — present',
       description: 'An app for following League of Legends esports. A personal product that brings my interest in competition together with what I most enjoy building: mobile experiences.',
       logoCaption: 'Project identity · Not an app screenshot',
+      playCta: 'View on Google Play',
       downloads: 'organic downloads',
       installs: 'active installs',
-      snapshot: 'Historical figures from the supplied CV; measurement date unknown. Not live analytics.',
-      snapshotDated: '* Figures from the CV; data as of {date}. Not live analytics.',
       showcase: {
         label: 'The app, live',
+        previous: 'Previous screenshot',
+        next: 'Next screenshot',
         mosaic: {
           label: '01 · Mosaic',
-          text: 'The full matchday at a glance: every game of the day, organized by league and status.',
+          text: 'The home screen brings together upcoming fixtures and matches for the day by competition.',
         },
         details: {
           label: '02 · Matches',
-          text: 'Every match under the microscope, the same Compose Multiplatform code running on Android and iOS.',
+          text: 'Match details bring the teams and their lineups together.',
         },
         stats: {
           label: '03 · Statistics',
-          text: 'More screen, more game: the adaptive layout unfolds the tournament statistics on tablet.',
+          text: 'League statistics show rankings for players, teams, and picks.',
         },
         widget: {
           label: '04 · Home',
@@ -272,8 +273,8 @@ export const translations: Record<Language, TranslationContent> = {
       currentLabel: 'Current work / On-site · Murcia',
       currentRole: 'IoT & Automation Engineer',
       currentPeriod: 'September 2026 — present · Full-time',
-      currentDescription: 'Designing, configuring, and integrating connected systems. From lighting and load automation to connecting devices with the logic that makes them work.',
-      currentTools: 'Home Assistant / Shelly / Local hardware',
+      currentDescription: 'I write control logic for industrial ventilation and machinery and integrate lighting and climate control in residential buildings.',
+      currentTools: 'Lua / LogicMachine / KNX / Zigbee / Home Assistant',
       experienceCta: 'Explore my experience',
     },
     experience: {
@@ -291,9 +292,8 @@ export const translations: Record<Language, TranslationContent> = {
           metadata: 'Full-time · Murcia · On-site',
           description: 'Designing, configuring, and integrating systems for homes and industrial environments, bringing connected devices together with automation logic.',
           details: [
-            'Integration of Home Assistant, Shelly, and smart devices.',
-            'Lighting and load automation, running on local mini-PCs or dedicated hardware.',
-            'Communications configuration, automation logic, and troubleshooting.',
+            'Wrote Lua control logic on LogicMachine to automatically adjust industrial ventilation and machinery based on sensor readings and KNX variables.',
+            'Integrated KNX, Zigbee, and Home Assistant to automate lighting and climate control across multiple homes, from the gateway to the control entities.',
           ],
         },
         navilens: {
@@ -351,11 +351,11 @@ export const translations: Record<Language, TranslationContent> = {
         },
         systems: {
           title: 'Connected systems',
-          description: 'Devices, communications, and automation that connect software to physical spaces.',
+          description: 'Lua programming on LogicMachine for industrial automation, plus integration of KNX, Zigbee, and Home Assistant in residential buildings.',
           evidence: 'In my work at Llamas',
         },
       },
-      visualNote: 'Kotlin Multiplatform, Compose Multiplatform, AWS S3, Home Assistant, Shelly and IoT use conceptual illustrations, not official logos. The other tools display brand logos.',
+      visualNote: 'Icons for connected systems, Kotlin Multiplatform, Compose Multiplatform, and AWS S3 are conceptual illustrations, not official logos.',
       workflow: 'Day to day / Git · GitHub · GitLab · Asana',
     },
     contact: {
@@ -364,10 +364,10 @@ export const translations: Record<Language, TranslationContent> = {
       description: 'Want to talk about software, a product, or an idea? Get in touch directly, or explore more of my work here.',
       email: 'Email me',
       cvLabel: 'My experience, in a PDF',
-      cvNote: 'Supplied July/August 2026 CV. It predates my role at Llamas; the experience on this website includes that role.',
+      cvNote: 'English version · PDF.',
     },
     footer: {
-      identity: 'Software engineering / Murcia, Spain',
+      identity: 'Software engineering / Spain',
       theme: 'Visual identity / Solitude Pine',
     },
   },
