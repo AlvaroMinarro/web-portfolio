@@ -57,17 +57,13 @@ const Projects = () => {
               <dd><RollingNumber value={metrics.secondaryValue} /></dd>
             </div>
           </dl>
-          <p className="evidence-note">
-            {metrics.source === 'google-play' ? (
-              <>
-                {t.projects.sourceDate}{' '}
-                <time dateTime={metrics.observedOn}>{metrics.observedDate}</time>.{' '}
-                {t.projects.reportingDelay}
-              </>
-            ) : metrics.observedDate ? (
-              t.projects.snapshotDated.replace('{date}', metrics.observedDate)
-            ) : t.projects.snapshot}
-          </p>
+          {metrics.source === 'google-play' && (
+            <p className="evidence-note">
+              {t.projects.sourceDate}{' '}
+              <time dateTime={metrics.observedOn}>{metrics.observedDate}</time>.{' '}
+              {t.projects.reportingDelay}
+            </p>
+          )}
 
           <div className="project-details">
             <div>
